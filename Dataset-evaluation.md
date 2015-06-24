@@ -10,6 +10,7 @@ Dataset must meet the following requirements to be able to generate a model from
 
 ### 2. Training
 Complete dataset is placed in a queue for training using some script. Results are saved in the database.
+See https://github.com/MTG/essentia/blob/master/FAQ.md#training-and-running-classifier-models-in-gaia.
 
 ### 3. Result analysis
 
